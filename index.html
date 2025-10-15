@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+     <html>
+         <head>
+             <meta charset="utf-8">
+             <meta name="description" content="this is a website that teaches HTML and CSS">
+             <!--no more than 160 characters, it needs to have relevant keywords that are common but not too common-->
+             <meta name="viewport" content=" width=device-width, inital-scale=1">
+             <!--this is for the responsive design of the website, it won't be as responsive in browser unless this is used-->
+             <meta name="keywords" content="coding, tutorials, html, css">
+             <!--doesn't really matter bc major search engines like google don't use much any more bc of spamming-->
+             <meta name="author" content="Briana Keilynn Hammond-Morris">
+             <!--<script type="text/javascript"></script>-->
+             <!--<script type="text/javascript" src="custom.js"></script>-->
+             <title>Cert Work</title>
+             <link rel="stylesheet" href="style.css">
+             <!--created once and used for way more pages. It has the least precedence most popular css -->
+             <!--relationship attribute is the relationship between the linked document and the linked document-->
+             <!--href is the link's destination, good to use relative file path so if you change where web page is hosted you don't need to change all linked parts-->
+            
+             <style>
+                 /*p,h1{*/
+                 /*    background-color:pink;*/
+                 /*}*/
+                 /*more flexible can add multiple selectors does take precedence over external css but not inline css*/
+             </style>
+             
+         </head>
+         
+         <body>
+             <noscript>Javascript not supported</noscript>
+             <!--so others know when their browser doesn't support javascript-->
+               <header>               
+                 <h1>H1</h1>
+                 <!--should only have 1 h1. Shouldn't have more than 3 levels. H1 is the outline of the page. H2 is fr subtopics within the bigger topic. h3 is for subtopics under those topics and so on and so forth. -->
+    
+                 <!--<hr> -->
+                 <!--html 5 outliner helps check that you properly did your hierarchy. Heading hierarchy is most important-->
+                  <!--they are semantic and mean a topic change and are known as horizontal rules -->
+                  <!--semantic means to add meaning. It's really important for assistive technology. It adds organization to our html document. It is easier to see and read. Most elements do not change anything but the assistive technologies-->
+                  <!--Article, Aside, Details, Figcaption, Figure, Footer, Header, Main, Mark, Nav, Section, Summary, Time are all semantic elements-->
+                  <!--divs (divider) it is a block element and span are not semantic because they did not provide any additional information. Want to avoid-->
+                 
+                  
+                  <nav aria-labelledby="primary-navigation">
+                     <!--<nav aria-label="primary-navigation" not used because aria-labeled by is linking them together therefore it needs to be recognized as being labeled. However it is equally accessible to assistive technology-->
+                     <!--nav elements are semantic elements. The list is also semantic html. Can be more than 1 nav in a web page. Label them so assistive technology knows which nav is which using aria -label. Can include a header in the nav-->
+                     
+                     <h2 id="primary-navigation">Briana Hammond-Morris</h2>
+                     <ul>
+                         <li><a class="link"href="http://www.google.com" target=_self title="This takes you to google">Google</a></li>
+                         <!--target where you want it to open the link. The default is self (_self) or to open in a new tab or window is _blank)-->
+             <!--add a title which appears when you hover over the hyperlink and gives slight info-->
+                         <li><a class="link"href="mailto:fakeemail.com">Email</a></li>
+                         <!--This is how you format an email link-->
+                         <!--can link to other personal web pages-->
+                         <li><a class="link"href="x">Li3</a></li>
+                         <li><a class="link"href="x">Li4</a></li>
+                     <!--absolute urls include address includes domain/hostname and protocol. They are used to link resources from other websites. Also used for your own website and deters bots. Not helpful or hurtful to seo. If move sites to new servers it is difficult you have to change every link-->
+                     
+                     <!--<img src="images/picture.jpg" alt="Mountain">-->
+                     <!--relative urls do not need full web address and are usually used for personal websites. path relative url just put name, if they are in the same folder, or if they are in a sub folder put folder name, the problem with them is they can easily be broken-->
+                     <!--<img src="/images/picture.jpg" alt="Mountain">-->
+                     <!--root relative starts with a slash and is always relative to the root of the site. Good when putting code in between servers.-->
+                     <!--protocol relative url host is included not the protocol and whatever protocol that was used on the website is the one that is used. Uses double slash. If a website uses http then that is the protocol that is used to request stuff. Slower nd easier to hack for hackers -->
+                     
+                     </ul>
+                 </nav>
+             </header>
+             
+             <!--headers are good for websites keeping in mind the hierarchy. This is semantic; it provides additional meaning that can have more than one header. They can not be inside another header, footer, or address elements.-->
+             
+             <main>
+                  <!--<section>-->
+                      <!--this is semantic html. However there is a more appropriate tag. This is more generic and both pass validation checks. Section defines an area in the webpage, but it still is n topic to the webpage-->
+                  <!--</section>-->
+                  
+                     <article>
+                         
+                         <h2> h2</h2>
+                          <p> p</p>
+                         <!--this is an article because it has its own topic. It is clear what this topic is but both pass a validation check. It is independent from the rest of the document.exc. an ad-->
+                         <section>
+                             <h3>h3</h3>
+                             
+                             <ol>
+                                 <li><a class="link"href="x">Li1</a></li>
+                                 <li><a class="link"href="x">Li2</a></li>
+                                 <li><a class="link"href="x">Li3</a></li>
+                                 <li><a class="link"href="x">Li4</a></li>
+                             </ol>
+                             
+                             <aside>
+                              <!--the sidebar to the page or another section of complementary text that is less important than the main stuff-->
+                             </aside>
+                             
+                             <details>
+                             <!--need to add summary-->
+                                 <summary>
+                                     <!--if this were a product then here you would dd product info, can use it like a quiz-->
+                                      <!--put question-->
+                                     <mark>Question</mark>
+                                     <!--mark is an inline element not a block elemnet.it highlights things-->
+                                    
+                                 </summary>
+                                 <p>
+                                      <!--put an answer -->
+                                    answer this is a <time datetime="9:42"> 9:42 </time>
+                                     <time datetime="PH3"> 3 hours</time>
+                                    <!--time provides meaning for browser and assistive technologies. datetime is for specific times it runs on a 24 hour clock. PT is for the duration-->
+                               
+                                    
+                                 </p>
+                             </details>
+                             
+                         </section>
+                         
+                      </article>
+                  
+             </main>
+             <!--only have one main area. It is good for the main area of the website.-->
+             
+             <footer>
+                 <p>
+                 &lt;&lt;&lt; &copy; <a href="index.html">Briana Hammond-Morris</a> &gt;&gt;&gt;
+                 </p>
+                 <!--validates page. &lt is the forward < and &gt is the backward > and &copy i the little trademark symbol thing-->
+             </footer>
+             <!--can have more than one footer-->
+         
+             <h1 style="color:purple; background-color:gray;">Css</h1>
+             <!--quick and permanent but lots of duplication inline css it takes precedence over internal and external css-->
+             <p> Howdy!</p> 
+             <p>partner</p>
+             
+             <hr>
+             
+             <div class="parent">
+                 <h1>John Adams</h1>
+                 <h2>Meep</h2>
+                 <h3>Spinal cord</h3>
+                 
+                 <div class="infant">
+                     <h1>Lime</h1>
+                     <!--not direct descendant of parent bc it is in another div-->
+                 </div>
+                 <!--direct descendants of parent-->
+             </div>
+             
+             <hr>
+             <!--they are semantic and mean a topic changek known as -->
+             <ul>
+                 <li>Hi</li>
+                 <li><a class="spine" href="x">Hi</a></li>
+                 <li><a class="linkthree"href="x">Hi</a></li>
+                 <li>Hi</li>
+             </ul>
+             
+             <hr>
+             
+             <div class="even-columns">
+                 <div class="one">
+                     <p>one</p>
+                 </div>
+                 
+                 <div class="two">
+                     <p>two</p>
+                 </div>
+                 
+                 <div class="three">
+                     <p>three</p>
+                 </div>
+             </div>
+             
+             <hr>
+             
+             <section>
+             <a href="even-columns">1</a>
+             <a href="x">2</a>
+             <a class="linkthree" href="x">3</a>
+             </section> 
+              
+              <hr>
+              
+             <section class="is">
+                 <h2><code>:is()</code></h2>
+                 <p> This is a newer pseudo class</p>
+                 <div class="example">
+                      <h3>h3</h3>
+                      <p> p1<a href="x">p</a></p>
+                      <h4>h4</h4>
+                      <p>p2</p>
+                      <p>p3</p>
+                      <p class="1a">p4</p>
+                      <!--classes nor id's cant start with a number or code begins to break. It is considered invalid and if something in css uses it it will skip over it-->
+                  </div>
+                  
+                  <hr>
+                  
+                 <h2><code>:where()</code></h2>
+                 <p> This is a newer pseudo class</p>
+                 <div class="example2">
+                      <h3>h3</h3>
+                      <p> p1<a href="x">p</a></p>
+                      <h4>h4</h4>
+                      <p>p2</p>
+                      <p>p3</p>
+                      <p class="1a">p4</p>
+                      <!--classes nor id's cant start with a number or code begins to break. It is considered invalid and if something in css uses it it will skip over it-->
+                  </div>
+              </section>
+              
+              <hr>
+              
+             <section class="is">
+                  <h2><code>:has()</code></h2>
+                  <p> This is the newest pseudo class and the most powerful</p>
+                  <div class="example3">
+                    
+                  <div class="example/">
+                      <h3>h3</h3>
+                      <p> p1<a href="x">p</a></p>
+                      <h4>h4</h4>
+                      <p>p2</p>
+                      <p>p3</p>
+                      <p class="beta">p4</p>
+                      <h5>pigeon</h5>
+                     
+                  </div>
+                   <hr>
+                 
+                  <div class="example/">
+                      <h3>h3</h3>
+                      <p> p1<a href="x">p</a></p>
+                      <h4>h4</h4>
+                      <p>p2</p>
+                      <p>p3</p>
+                      <p class="beta">p4</p>
+                      <!--classes nor id's cant start with a number or code begins to break. It is considered invalid and if something in css uses it it will skip over it-->
+                  </div>
+                  </div>
+             
+               
+                 
+              </section>
+              
+             <hr>
+              
+             <table>
+                 <tr>
+                      <!--tr stands for table row-->
+                      <th> 
+                      <!--th stands for table header -->
+                         Name
+                      </th>
+                      <th>
+                         Favorite color
+                      </th>
+                      <th>
+                         Favorite Food
+                      </th>
+                      <th>Favorite place to go</th>
+                      <!--if you have a table header but do not include enough table data in each table row then that row will be blank-->
+                 </tr>
+                 
+                 <tr>
+                     <!--td stands for table data-->
+                     <td> Alice</td>
+                     <td>Pink</td>
+                     <td>Soup</td>
+                 </tr>
+                 
+                  <tr>
+                     <td> James </td>
+                     <td>Black</td>
+                     <td>Pizza</td>
+                 </tr>
+             </table>
+              
+              
+              
+             <script src="app.js"></script>
+        </body>
+    </html>
