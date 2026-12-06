@@ -275,8 +275,129 @@
                      <td>Pizza</td>
                  </tr>
              </table>
-              
-              
+
+              <form action="action_page.php" method="POST">
+                <!--This is where the data is ging to go-->
+                <!--get is considered insecure. It appends your data t the url of the page. It puts the data at the end of the url and adds a quetsionmark at the end,-->
+                <!--post is used for things like usernames and passwords that need more security-->
+                <section>
+                    <label for="title">Title:</label>
+                   
+                    
+                    
+                     <label for="dr">Dr.</label>
+                    <input type="radio" id="dr" name="title" value="Dr.">
+                     <label for="mr" >Mr.</label>
+                    <input type="radio"  id="mr" name="title" value="Mr.">
+                     
+                     <label for="mrs">Mrs.</label>
+                    <input type="radio" id="mrs" name="title" value="Mrs.">
+                     
+                     <label for="ms">Ms.</label>
+                     <input type="radio" id="ms" name="title" value="Ms.">
+                     <!--radio makes the little dots as input options. By giving them the same name tehy become the same group so you can only select on at a time. Itf they dont have the same name then you cna select multiple at once-->
+                     
+                 </section>
+                 <section>
+                      <label for="fname">Enter First Name</label>
+                     <!--this si where you tell the user what infrmation they need to input in the website.It is considered good practice to ad a for element and input what you need it for.-->
+                     <input type="text" id="fname" name="fname" placeholder="Spongebob" required>
+                     <!--this is where the info will be input. There are different kinds of input. Text is used to. Set the id to the same name as its label's for attribute. This is so when you select the label it automatically trasfers yoou to the textbox. It is als good for people with screen readers so they can easily navigate your website. The name attribute is for when we receive teh attribute. It is like a variable of sorts. The placeholder elemnt is to have some pre-input text before the user inputs their data. Adding required to the end causes a pop up to appear if there is no data inputed and halts the data submission process.-->
+            
+                 </section>
+                 
+                 <section>
+                     <label for="lname">Enter Last Name</label>
+                     <input type="text" id="lname" name="lname" placeholder="Squarepants" required>
+                 </section>
+                 
+                 <section>
+                     <label for="pass">Enter Password</label>
+                     <input type="text" id="pass" name="pass" placeholder="12345" max-length="5" required>
+                     
+                     <!--the max length that can be input will be 5 characters.-->
+                 </section>
+                 <section>
+                     <input type="reset">
+                     <!--This resets everyting in the form-->
+                     <input type="submit">
+                     <!--This submits the data-->
+                 </section>
+                 
+                 <section>
+                     <label for="phone">Phone Number</label>
+                     <input type="tel" id="phone" name="phone" placeholder="567-897-9089" required>
+                     
+                     <!--thsi is fr a phone numebr-->
+                 </section>
+                 <section>
+                     <label for="birthday">Birthdate</label>
+                     <input type="date" id="birthday" name="birtday"  required>
+                     <!--a calander is addede because of teh input type being a date-->
+                 </section>
+                 <section>
+                     <label for="title">Payment:</label>
+                     <!--select creates a dropdown menu-->
+                    <select for="title" required>
+                        <option>select option</option>
+                        <option>visa</option>
+                        <option>mastercard</option>
+                    </select>
+
+                 </section>
+                 <section>
+                    <label for="subscribe">Subscribe</label>
+                    <input type="checkbox" id="subscribe" required>
+                    <!--makes a check box -->
+                 </section>
+             </form>
+             
+             <a href=".body">
+             <img width:"100" height:"66" src="https://codehs.com/uploads/783cbb8ec21c81ca000fffcb7d20c392" alt="cat meme">
+             <!--can link images that are n computer and o the web-->
+             <!--alt tag fo rif images cant load for some reason-->
+             <!--can set with width and height-->
+             <!--pixels are not a erfectly set unit of measurement-->
+             <!--aspect ratio is the width and the height compared to one anther dont add the px -->
+             <!--by adding a link on the outside the image is now a link as well-->
+             <!--you can put an image inside of any other html tag-->
+             </a>
+             <!--There are different file types for images because many images can make very large unpractical files and the different file types copess the information differently.-->
+             <!--loseless compression compresses all data.-->
+             <!--losey compression means that various pixelated data is left out o the file to further reduce file size.-->
+             <!--not all devices can use the same file type-->
+             <!--jpeg (joint photographic expert group) is the most cmn because its compatiable with nearly all devices and works very well it is losy compression-->
+             <!--jpg is essentially the same as jpeg except it doesnt have an e. Windows could only show 3 characters at a time therefore the shortneed it but now they ca show more than 3 at a time.-->
+             <!--gif is a lossless compression. Originally for graphics and logos so only has 256 colors s opposed to the 16 millio colors of jpeg and jpg. can allow multiple images in the same file and createds an animation -->
+             <!--png has a transparent background for logos and banners that need to be displayed oevr. they are loseless superior to gif because they hold more colors and are more compressed but tehy do not animate-->
+             <!--bmp windows image style format tat stores images in the form of rectangular grids capabel of storing data in 16 24 oor 32 color depth cmparatively larer file size still can be compressed without losing quality-->
+             <!--tiff focuses on being high quality its uncommon dont lose quality no matter what slow to load because of huge file sizes-->
+             <!--psd only for photshop  used for people to make and reert changes and used for design teams-->
+             <!--raw is used in images for phones. Raw is the least processed file type. Used by photographers because the can edit more/better. Gets all stuff naked eye can not see. Can color grade better. Not easily accessable. Different raw formats are made from different companies and they are different.-->
+             <!--rceoevrit can recover lost files-->
+                        <section>
+                 <h3> Audio Tag</h3>
+                 <audio controls controlsList="nodownload"  autoplay loop >
+                 
+                     <source src="https://codehs.com/uploads/e1faaf6acbee98fd3534cf7cd1825f69" type="audio/mpeg">
+                     <!--can use alternate ways to enter the source for the audio. Use this because there can be multiple file types at the same time. You can use backups so if the computer can't find the file then it goes through the list until it does. Can specify the file types.-->
+                 </audio>
+             
+                 <!--This is the tag for audio. Needs controls, can't see until you do it same for video tag. The controllist removes the download option autoplay cause it to start to play immediately after you open the site. The loop option makes it loop after it ends. muted causes it to start off as muted but you can still change it. -->
+             </section>
+             
+             <section>
+                 <h3>Video Tag</h3>
+                 <video width="100px" height="100px" controls  autoplay loop muted poster="html.png">
+                     
+                     <source src="movie">
+                 </video>
+                 
+                 <!--needs a control tag. Need to specify width and height before it works. Can specify a thumbnail with a poster. can specify other file tags just like html-->
+             </section>
+             
+             <div></div>
+             
               
              <script src="app.js"></script>
         </body>
